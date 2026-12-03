@@ -1,0 +1,41 @@
+# Module 04 — Machine Learning Specialization: Course 2
+
+## _Advance Learning Algorithms_
+
+## Overview
+
+This module covers the second course of the Machine Learning Specialization: advanced learning algorithms. It focuses on neural networks and how to build and train them.
+
+## Learning Objectives
+
+- Understand how neural networks work, including layers, activations, and forward propagation.
+- Implement neural networks for prediction.
+- Understand how neural networks are trained.
+- Practice building and evaluating models.
+
+## Topics Covered
+
+### 1. Neural Networks [`↗`](01-neural-networks/)
+
+**Notebook: [`1.1-binary-classification-with-tensorflow.ipynb`](01-neural-networks/1.1-binary-classification-with-tensorflow.ipynb) — Binary Classification with TensorFlow**
+
+- Loading and inspecting the breast cancer dataset (features, class distribution, missing values)
+- Stratified train/test split and feature scaling with `StandardScaler`
+- Building a neural network with `tf.keras.Sequential` and `Dense` layers (ReLU hidden layers, sigmoid output)
+- Compiling with the Adam optimizer and binary cross-entropy loss
+- Training with a validation split and plotting accuracy and loss curves
+- Evaluating on the test set with accuracy and a classification report
+
+### 2. Neural Networks Training [`↗`](02-neural-networks-training/)
+
+_Notebooks to be added in [`02-neural-networks-training/`](02-neural-networks-training/)._
+
+## Environment and Dependencies
+
+Notebooks are developed using Python and Jupyter Notebook in an Anaconda environment. Dependencies are maintained in the repository's root `requirements.txt`.
+
+## Completion Details
+
+- **Start Date:** December 3, 2026
+- **Completion Date:** -
+- **Status:** In Progress
