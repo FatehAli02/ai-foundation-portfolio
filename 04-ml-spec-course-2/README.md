@@ -35,7 +35,13 @@ This module covers the second course of the Machine Learning Specialization: adv
 
 ### 2. Neural Networks Training [`↗`](02-neural-networks-training/)
 
-_Notebooks to be added in [`02-neural-networks-training/`](02-neural-networks-training/)._
+**Notebook: [`2.1-softmax-&-activation-functions.ipynb`](02-neural-networks-training/2.1-softmax-&-activation-functions.ipynb) — Softmax & Activation Functions**
+
+- Implementing the linear, sigmoid, and ReLU activation functions with NumPy and plotting them together
+- Implementing softmax to turn logits into class probabilities that sum to 1, and picking the class with `np.argmax`
+- Making softmax numerically stable by subtracting the maximum logit, shown with very large logits (1000–1002)
+- Building softmax regression by hand: weights `W` (3×2) and biases `b`, logits via `np.dot(W, x) + b`, then softmax and prediction
+- Using TensorFlow for softmax with `tf.nn.softmax` and computing `SparseCategoricalCrossentropy(from_logits=True)` loss
 
 ## Environment and Dependencies
 
