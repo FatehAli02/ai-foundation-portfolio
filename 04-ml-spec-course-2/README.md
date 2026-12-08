@@ -26,6 +26,13 @@ This module covers the second course of the Machine Learning Specialization: adv
 - Training with a validation split and plotting accuracy and loss curves
 - Evaluating on the test set with accuracy and a classification report
 
+**Notebook: [`1.2-neural-nets-forward-propagation.ipynb`](01-neural-networks/1.2-neural-nets-forward-propagation.ipynb) — Forward Propagation from Scratch**
+
+- Setting up weights and biases for a small network (2 inputs, 3 hidden units, 1 output)
+- Implementing the ReLU and sigmoid activation functions with NumPy
+- Computing each layer's output with matrix multiplication (`np.dot`) and biases
+- Converting the output probability to a class using a 0.5 threshold
+
 ### 2. Neural Networks Training [`↗`](02-neural-networks-training/)
 
 _Notebooks to be added in [`02-neural-networks-training/`](02-neural-networks-training/)._
